@@ -1,11 +1,11 @@
 {
-  "generated": "2026-11-28T14:45:26.521900+00:00",
+  "generated": "2026-11-29T14:46:23.878712+00:00",
   "rate": {
     "currentRange": {
       "lower": 3.75,
       "upper": 4.0
     },
-    "asOfDate": "2026-11-28",
+    "asOfDate": "2026-11-29",
     "lastChange": {
       "date": "2026-09-17",
       "direction": "raised",
@@ -25,8 +25,8 @@
   "newsLean": {
     "label": "Leaning toward holding/hiking",
     "dovishCount": 0,
-    "hawkishCount": 5,
-    "headlineCount": 7,
+    "hawkishCount": 6,
+    "headlineCount": 8,
     "headlines": [
       {
         "title": "UK Stock Market Today: FTSE 100 Futures Slip On Hawkish Fed And Pound Weakness",
@@ -38,6 +38,14 @@
       },
       {
         "title": "A Jumbo Rate Hike Debate is Brewing for the December Fed Meeting as Bond Yields Rip Higher on Hot Inflation Data",
+        "dovishHits": [],
+        "hawkishHits": [
+          "hike"
+        ],
+        "score": -1
+      },
+      {
+        "title": "The Fed Enters Its Blackout Period This Weekend With a December Rate Hike 100% Priced In",
         "dovishHits": [],
         "hawkishHits": [
           "hike"
