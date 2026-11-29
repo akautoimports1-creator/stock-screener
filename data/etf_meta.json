@@ -1,9 +1,9 @@
 {
-  "last_updated": "2026-11-28T14:45:07.203982+00:00",
+  "last_updated": "2026-11-29T14:46:01.866844+00:00",
   "total_symbols": 5830,
-  "with_expense_ratio": 5714,
-  "with_aum": 5670,
-  "with_year_change": 4589,
-  "with_distribution_yield": 4366,
+  "with_expense_ratio": 5560,
+  "with_aum": 5522,
+  "with_year_change": 4469,
+  "with_distribution_yield": 4254,
   "errors": 0
 }
