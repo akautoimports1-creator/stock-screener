@@ -1,11 +1,11 @@
 {
-  "generated": "2026-11-30T17:41:26.174028+00:00",
+  "generated": "2026-12-02T00:41:27.014608+00:00",
   "rate": {
     "currentRange": {
       "lower": 3.75,
       "upper": 4.0
     },
-    "asOfDate": "2026-11-30",
+    "asOfDate": "2026-12-01",
     "lastChange": {
       "date": "2026-09-17",
       "direction": "raised",
@@ -26,7 +26,7 @@
     "label": "Leaning toward holding/hiking",
     "dovishCount": 0,
     "hawkishCount": 6,
-    "headlineCount": 8,
+    "headlineCount": 9,
     "headlines": [
       {
         "title": "UK Stock Market Today: FTSE 100 Futures Slip On Hawkish Fed And Pound Weakness",
@@ -43,6 +43,18 @@
           "hike"
         ],
         "score": -1
+      },
+      {
+        "title": "Banks Just Pulled $65 Billion From the Fed\u2019s Standing Repo Facility in 2 Days",
+        "dovishHits": [],
+        "hawkishHits": [],
+        "score": 0
+      },
+      {
+        "title": "Traders Now See the Fed Hiking Rates in December and Again in January",
+        "dovishHits": [],
+        "hawkishHits": [],
+        "score": 0
       },
       {
         "title": "The Fed Enters Its Blackout Period This Weekend With a December Rate Hike 100% Priced In",
@@ -71,21 +83,6 @@
       },
       {
         "title": "Bill Ackman Says the Fed Is \u201cAbout to Make Another Mistake\u201d on Dec. 9",
-        "dovishHits": [],
-        "hawkishHits": [],
-        "score": 0
-      },
-      {
-        "title": "The New York Fed\u2019s John Williams Won\u2019t Rule Out Back-to-Back Rate Hikes",
-        "dovishHits": [],
-        "hawkishHits": [
-          "hike",
-          "hikes"
-        ],
-        "score": -2
-      },
-      {
-        "title": "The Fed\u2019s Biggest Dove Sees No Clear Path Back to 2% Inflation",
         "dovishHits": [],
         "hawkishHits": [],
         "score": 0
