@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-02T00:41:27.014608+00:00",
+  "generated": "2026-12-03T05:52:32.167891+00:00",
   "rate": {
     "currentRange": {
       "lower": 3.75,
       "upper": 4.0
     },
-    "asOfDate": "2026-12-01",
+    "asOfDate": "2026-12-02",
     "lastChange": {
       "date": "2026-09-17",
       "direction": "raised",
@@ -25,22 +25,14 @@
   "newsLean": {
     "label": "Leaning toward holding/hiking",
     "dovishCount": 0,
-    "hawkishCount": 6,
-    "headlineCount": 9,
+    "hawkishCount": 5,
+    "headlineCount": 8,
     "headlines": [
       {
         "title": "UK Stock Market Today: FTSE 100 Futures Slip On Hawkish Fed And Pound Weakness",
         "dovishHits": [],
         "hawkishHits": [
           "hawkish"
-        ],
-        "score": -1
-      },
-      {
-        "title": "A Jumbo Rate Hike Debate is Brewing for the December Fed Meeting as Bond Yields Rip Higher on Hot Inflation Data",
-        "dovishHits": [],
-        "hawkishHits": [
-          "hike"
         ],
         "score": -1
       },
@@ -86,6 +78,15 @@
         "dovishHits": [],
         "hawkishHits": [],
         "score": 0
+      },
+      {
+        "title": "The New York Fed\u2019s John Williams Won\u2019t Rule Out Back-to-Back Rate Hikes",
+        "dovishHits": [],
+        "hawkishHits": [
+          "hike",
+          "hikes"
+        ],
+        "score": -2
       }
     ]
   }
