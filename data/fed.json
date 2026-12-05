@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-04T06:35:12.861503+00:00",
+  "generated": "2026-12-05T14:55:21.066933+00:00",
   "rate": {
     "currentRange": {
       "lower": 3.75,
       "upper": 4.0
     },
-    "asOfDate": "2026-12-03",
+    "asOfDate": "2026-12-05",
     "lastChange": {
       "date": "2026-09-17",
       "direction": "raised",
@@ -26,13 +26,21 @@
     "label": "Leaning toward holding/hiking",
     "dovishCount": 0,
     "hawkishCount": 5,
-    "headlineCount": 8,
+    "headlineCount": 7,
     "headlines": [
       {
         "title": "UK Stock Market Today: FTSE 100 Futures Slip On Hawkish Fed And Pound Weakness",
         "dovishHits": [],
         "hawkishHits": [
           "hawkish"
+        ],
+        "score": -1
+      },
+      {
+        "title": "Trump Says Fed Chair Kevin Warsh Called Him Days Before an Expected Rate Hike",
+        "dovishHits": [],
+        "hawkishHits": [
+          "hike"
         ],
         "score": -1
       },
@@ -70,21 +78,6 @@
         "hawkishHits": [
           "tighten",
           "tightens"
-        ],
-        "score": -2
-      },
-      {
-        "title": "Bill Ackman Says the Fed Is \u201cAbout to Make Another Mistake\u201d on Dec. 9",
-        "dovishHits": [],
-        "hawkishHits": [],
-        "score": 0
-      },
-      {
-        "title": "The New York Fed\u2019s John Williams Won\u2019t Rule Out Back-to-Back Rate Hikes",
-        "dovishHits": [],
-        "hawkishHits": [
-          "hike",
-          "hikes"
         ],
         "score": -2
       }
