@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-06T14:54:12.167575+00:00",
+  "generated": "2026-12-07T17:51:44.019445+00:00",
   "rate": {
     "currentRange": {
       "lower": 3.75,
       "upper": 4.0
     },
-    "asOfDate": "2026-12-06",
+    "asOfDate": "2026-12-07",
     "lastChange": {
       "date": "2026-09-17",
       "direction": "raised",
@@ -24,15 +24,31 @@
   },
   "newsLean": {
     "label": "Leaning toward holding/hiking",
-    "dovishCount": 0,
+    "dovishCount": 1,
     "hawkishCount": 5,
-    "headlineCount": 7,
+    "headlineCount": 8,
     "headlines": [
       {
         "title": "UK Stock Market Today: FTSE 100 Futures Slip On Hawkish Fed And Pound Weakness",
         "dovishHits": [],
         "hawkishHits": [
           "hawkish"
+        ],
+        "score": -1
+      },
+      {
+        "title": "Trump Blames the Fed for a \u201cDead\u201d Housing Market and Wants a \u201cGiant\u201d Rate Cut",
+        "dovishHits": [
+          "cut"
+        ],
+        "hawkishHits": [],
+        "score": 1
+      },
+      {
+        "title": "Apollo\u2019s Slok Says Inflation Has Peaked and a Fed Rate Hike Would Be a \u201cBig Mistake\u201d",
+        "dovishHits": [],
+        "hawkishHits": [
+          "hike"
         ],
         "score": -1
       },
@@ -71,15 +87,6 @@
           "hike"
         ],
         "score": -1
-      },
-      {
-        "title": "Bessent Warns the Fed Could Be Making a \u201cPolicy Mistake\u201d if It Over-Tightens",
-        "dovishHits": [],
-        "hawkishHits": [
-          "tighten",
-          "tightens"
-        ],
-        "score": -2
       }
     ]
   }
