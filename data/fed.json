@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-07T17:51:44.019445+00:00",
+  "generated": "2026-12-08T17:30:33.106416+00:00",
   "rate": {
     "currentRange": {
       "lower": 3.75,
       "upper": 4.0
     },
-    "asOfDate": "2026-12-07",
+    "asOfDate": "2026-12-08",
     "lastChange": {
       "date": "2026-09-17",
       "direction": "raised",
@@ -33,6 +33,14 @@
         "dovishHits": [],
         "hawkishHits": [
           "hawkish"
+        ],
+        "score": -1
+      },
+      {
+        "title": "Wednesday\u2019s Fed Rate Hike Could Be Bigger Than Wall Street Expects. Here\u2019s Why",
+        "dovishHits": [],
+        "hawkishHits": [
+          "hike"
         ],
         "score": -1
       },
@@ -74,14 +82,6 @@
       },
       {
         "title": "The Fed Enters Its Blackout Period This Weekend With a December Rate Hike 100% Priced In",
-        "dovishHits": [],
-        "hawkishHits": [
-          "hike"
-        ],
-        "score": -1
-      },
-      {
-        "title": "Ed Yardeni Wants Double the Fed Rate Hike the Market Expects",
         "dovishHits": [],
         "hawkishHits": [
           "hike"
