@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-08T17:30:33.106416+00:00",
+  "generated": "2026-12-09T19:39:03.863306+00:00",
   "rate": {
     "currentRange": {
       "lower": 3.75,
       "upper": 4.0
     },
-    "asOfDate": "2026-12-08",
+    "asOfDate": "2026-12-09",
     "lastChange": {
       "date": "2026-09-17",
       "direction": "raised",
@@ -14,7 +14,7 @@
       "toUpper": 4.0
     },
     "lastMeeting": {
-      "date": "2026-10-28",
+      "date": "2026-12-09",
       "action": "held",
       "bps": 0
     }
@@ -26,13 +26,27 @@
     "label": "Leaning toward holding/hiking",
     "dovishCount": 1,
     "hawkishCount": 5,
-    "headlineCount": 8,
+    "headlineCount": 7,
     "headlines": [
+      {
+        "title": "Australian Stock Market Today: ASX Futures Stall As Traders Focus On RBA And Fed",
+        "dovishHits": [],
+        "hawkishHits": [],
+        "score": 0
+      },
       {
         "title": "UK Stock Market Today: FTSE 100 Futures Slip On Hawkish Fed And Pound Weakness",
         "dovishHits": [],
         "hawkishHits": [
           "hawkish"
+        ],
+        "score": -1
+      },
+      {
+        "title": "Trump Tells the Fed \u201cThere Is No Inflation\u201d Before Expected Rate Hike",
+        "dovishHits": [],
+        "hawkishHits": [
+          "hike"
         ],
         "score": -1
       },
@@ -62,26 +76,6 @@
       },
       {
         "title": "Trump Says Fed Chair Kevin Warsh Called Him Days Before an Expected Rate Hike",
-        "dovishHits": [],
-        "hawkishHits": [
-          "hike"
-        ],
-        "score": -1
-      },
-      {
-        "title": "Banks Just Pulled $65 Billion From the Fed\u2019s Standing Repo Facility in 2 Days",
-        "dovishHits": [],
-        "hawkishHits": [],
-        "score": 0
-      },
-      {
-        "title": "Traders Now See the Fed Hiking Rates in December and Again in January",
-        "dovishHits": [],
-        "hawkishHits": [],
-        "score": 0
-      },
-      {
-        "title": "The Fed Enters Its Blackout Period This Weekend With a December Rate Hike 100% Priced In",
         "dovishHits": [],
         "hawkishHits": [
           "hike"
