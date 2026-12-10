@@ -1,9 +1,9 @@
 {
-  "last_updated": "2026-12-09T19:32:04.941045+00:00",
-  "total_symbols": 7261,
-  "with_pe": 3320,
-  "with_forward_pe": 4437,
-  "with_peg": 2695,
-  "with_news": 5681,
-  "errors": 0
+  "last_updated": "2026-12-10T21:34:23.084033+00:00",
+  "total_symbols": 7260,
+  "with_pe": 3065,
+  "with_forward_pe": 4048,
+  "with_peg": 2486,
+  "with_news": 5507,
+  "errors": 217
 }
