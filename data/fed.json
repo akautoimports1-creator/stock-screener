@@ -1,22 +1,22 @@
 {
-  "generated": "2026-12-10T21:40:58.594566+00:00",
+  "generated": "2026-12-11T22:39:28.869452+00:00",
   "rate": {
     "currentRange": {
-      "lower": 3.75,
-      "upper": 4.0
+      "lower": 4.0,
+      "upper": 4.25
     },
-    "asOfDate": "2026-12-09",
+    "asOfDate": "2026-12-11",
     "lastChange": {
-      "date": "2026-09-17",
+      "date": "2026-12-10",
       "direction": "raised",
       "bps": 25,
-      "fromUpper": 3.75,
-      "toUpper": 4.0
+      "fromUpper": 4.0,
+      "toUpper": 4.25
     },
     "lastMeeting": {
       "date": "2026-12-09",
-      "action": "held",
-      "bps": 0
+      "action": "raised",
+      "bps": 25
     }
   },
   "nextMeeting": {
@@ -25,7 +25,7 @@
   "newsLean": {
     "label": "Leaning toward holding/hiking",
     "dovishCount": 1,
-    "hawkishCount": 6,
+    "hawkishCount": 5,
     "headlineCount": 10,
     "headlines": [
       {
@@ -55,6 +55,20 @@
         "score": -1
       },
       {
+        "title": "Why The Fed Said No To Trump: In The Nixon Era, $1M In Stocks Fell To $532,000 After Inflation",
+        "dovishHits": [],
+        "hawkishHits": [],
+        "score": 0
+      },
+      {
+        "title": "The S&P 500 Fell 2.9% The Day After A Fed Hike. Here's What Followed The Last 22 Drops Like It",
+        "dovishHits": [],
+        "hawkishHits": [
+          "hike"
+        ],
+        "score": -1
+      },
+      {
         "title": "8 Fed Officials Now See 3 More Rate Hikes in 2027, the New Dot Plot Shows",
         "dovishHits": [],
         "hawkishHits": [
@@ -70,22 +84,6 @@
           "hike"
         ],
         "score": -1
-      },
-      {
-        "title": "Wednesday\u2019s Fed Rate Hike Could Be Bigger Than Wall Street Expects. Here\u2019s Why",
-        "dovishHits": [],
-        "hawkishHits": [
-          "hike"
-        ],
-        "score": -1
-      },
-      {
-        "title": "Trump Blames the Fed for a \u201cDead\u201d Housing Market and Wants a \u201cGiant\u201d Rate Cut",
-        "dovishHits": [
-          "cut"
-        ],
-        "hawkishHits": [],
-        "score": 1
       }
     ]
   }
