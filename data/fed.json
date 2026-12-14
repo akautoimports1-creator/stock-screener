@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-13T20:37:42.056417+00:00",
+  "generated": "2026-12-14T23:48:18.664171+00:00",
   "rate": {
     "currentRange": {
       "lower": 4.0,
       "upper": 4.25
     },
-    "asOfDate": "2026-12-13",
+    "asOfDate": "2026-12-14",
     "lastChange": {
       "date": "2026-12-10",
       "direction": "raised",
@@ -55,6 +55,15 @@
         "score": -1
       },
       {
+        "title": "Fed\u2019s Kashkari Says Inflation Is \u201cStill Way Too High\u201d and More Rate Hikes Are Likely in 2027",
+        "dovishHits": [],
+        "hawkishHits": [
+          "hike",
+          "hikes"
+        ],
+        "score": -2
+      },
+      {
         "title": "\u201cWe Haven\u2019t Done Enough\u201d: Fed\u2019s Lisa Cook Wants More Rate Hikes",
         "dovishHits": [],
         "hawkishHits": [
@@ -76,15 +85,6 @@
           "hike"
         ],
         "score": -1
-      },
-      {
-        "title": "8 Fed Officials Now See 3 More Rate Hikes in 2027, the New Dot Plot Shows",
-        "dovishHits": [],
-        "hawkishHits": [
-          "hike",
-          "hikes"
-        ],
-        "score": -2
       }
     ]
   }
