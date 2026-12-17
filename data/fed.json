@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-16T16:31:51.543021+00:00",
+  "generated": "2026-12-17T12:06:56.907993+00:00",
   "rate": {
     "currentRange": {
       "lower": 4.0,
@@ -25,8 +25,8 @@
   "newsLean": {
     "label": "Leaning toward holding/hiking",
     "dovishCount": 0,
-    "hawkishCount": 5,
-    "headlineCount": 9,
+    "hawkishCount": 4,
+    "headlineCount": 8,
     "headlines": [
       {
         "title": "Australian Stock Market Today: ASX Futures Hold Steady As Fed Rate Decision Looms",
