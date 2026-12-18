@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-17T12:06:56.907993+00:00",
+  "generated": "2026-12-18T11:48:53.542816+00:00",
   "rate": {
     "currentRange": {
       "lower": 4.0,
       "upper": 4.25
     },
-    "asOfDate": "2026-12-16",
+    "asOfDate": "2026-12-17",
     "lastChange": {
       "date": "2026-12-10",
       "direction": "raised",
@@ -25,8 +25,8 @@
   "newsLean": {
     "label": "Leaning toward holding/hiking",
     "dovishCount": 0,
-    "hawkishCount": 4,
-    "headlineCount": 8,
+    "hawkishCount": 2,
+    "headlineCount": 6,
     "headlines": [
       {
         "title": "Australian Stock Market Today: ASX Futures Hold Steady As Fed Rate Decision Looms",
@@ -45,14 +45,6 @@
         "dovishHits": [],
         "hawkishHits": [],
         "score": 0
-      },
-      {
-        "title": "UK Stock Market Today: FTSE 100 Futures Slip On Hawkish Fed And Pound Weakness",
-        "dovishHits": [],
-        "hawkishHits": [
-          "hawkish"
-        ],
-        "score": -1
       },
       {
         "title": "Fed\u2019s Kashkari Says Inflation Is \u201cStill Way Too High\u201d and More Rate Hikes Are Likely in 2027",
@@ -77,14 +69,6 @@
         "dovishHits": [],
         "hawkishHits": [],
         "score": 0
-      },
-      {
-        "title": "The S&P 500 Fell 2.9% The Day After A Fed Hike. Here's What Followed The Last 22 Drops Like It",
-        "dovishHits": [],
-        "hawkishHits": [
-          "hike"
-        ],
-        "score": -1
       }
     ]
   }
