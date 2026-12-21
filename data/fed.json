@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-20T11:24:09.523288+00:00",
+  "generated": "2026-12-21T13:47:34.941514+00:00",
   "rate": {
     "currentRange": {
       "lower": 4.0,
       "upper": 4.25
     },
-    "asOfDate": "2026-12-19",
+    "asOfDate": "2026-12-21",
     "lastChange": {
       "date": "2026-12-10",
       "direction": "raised",
@@ -26,22 +26,10 @@
     "label": "Leaning toward holding/hiking",
     "dovishCount": 0,
     "hawkishCount": 1,
-    "headlineCount": 4,
+    "headlineCount": 2,
     "headlines": [
       {
         "title": "Australian Stock Market Today: ASX Futures Hold Steady As Fed Rate Decision Looms",
-        "dovishHits": [],
-        "hawkishHits": [],
-        "score": 0
-      },
-      {
-        "title": "Trump\u2019s \u2018Human Printer\u2019 Tries to Prompt the Fed Money Printer Ahead of Today\u2019s Rate Decision. The Market Says It Won\u2019t Work.",
-        "dovishHits": [],
-        "hawkishHits": [],
-        "score": 0
-      },
-      {
-        "title": "Australian Stock Market Today: ASX Futures Stall As Traders Focus On RBA And Fed",
         "dovishHits": [],
         "hawkishHits": [],
         "score": 0
