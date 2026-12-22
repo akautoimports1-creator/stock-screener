@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-21T13:47:34.941514+00:00",
+  "generated": "2026-12-22T13:11:18.195203+00:00",
   "rate": {
     "currentRange": {
       "lower": 4.0,
       "upper": 4.25
     },
-    "asOfDate": "2026-12-21",
+    "asOfDate": "2026-12-22",
     "lastChange": {
       "date": "2026-12-10",
       "direction": "raised",
@@ -25,14 +25,16 @@
   "newsLean": {
     "label": "Leaning toward holding/hiking",
     "dovishCount": 0,
-    "hawkishCount": 1,
+    "hawkishCount": 2,
     "headlineCount": 2,
     "headlines": [
       {
-        "title": "Australian Stock Market Today: ASX Futures Hold Steady As Fed Rate Decision Looms",
+        "title": "Australian Stock Market Today: ASX Futures Edge Up On Hawkish Fed Rate Expectations",
         "dovishHits": [],
-        "hawkishHits": [],
-        "score": 0
+        "hawkishHits": [
+          "hawkish"
+        ],
+        "score": -1
       },
       {
         "title": "Fed\u2019s Kashkari Says Inflation Is \u201cStill Way Too High\u201d and More Rate Hikes Are Likely in 2027",
