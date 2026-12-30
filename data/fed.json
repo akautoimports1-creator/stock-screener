@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-29T14:15:33.734762+00:00",
+  "generated": "2026-12-30T13:24:04.546717+00:00",
   "rate": {
     "currentRange": {
       "lower": 4.0,
       "upper": 4.25
     },
-    "asOfDate": "2026-12-29",
+    "asOfDate": "2026-12-30",
     "lastChange": {
       "date": "2026-12-10",
       "direction": "raised",
@@ -26,8 +26,14 @@
     "label": "Leaning toward holding/hiking",
     "dovishCount": 0,
     "hawkishCount": 2,
-    "headlineCount": 2,
+    "headlineCount": 3,
     "headlines": [
+      {
+        "title": "UK Stock Market Today: FTSE 100 Futures Edge Higher As Fed Minutes Loom",
+        "dovishHits": [],
+        "hawkishHits": [],
+        "score": 0
+      },
       {
         "title": "Australian Stock Market Today: ASX Futures Edge Up On Hawkish Fed Rate Expectations",
         "dovishHits": [],
