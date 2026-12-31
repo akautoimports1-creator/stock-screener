@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-30T13:24:04.546717+00:00",
+  "generated": "2026-12-31T13:42:29.225691+00:00",
   "rate": {
     "currentRange": {
       "lower": 4.0,
       "upper": 4.25
     },
-    "asOfDate": "2026-12-30",
+    "asOfDate": "2026-12-31",
     "lastChange": {
       "date": "2026-12-10",
       "direction": "raised",
@@ -26,8 +26,16 @@
     "label": "Leaning toward holding/hiking",
     "dovishCount": 0,
     "hawkishCount": 2,
-    "headlineCount": 3,
+    "headlineCount": 4,
     "headlines": [
+      {
+        "title": "Canadian Stock Market Today: TSX Futures Nudge Higher On Hawkish Fed Minutes Watch",
+        "dovishHits": [],
+        "hawkishHits": [
+          "hawkish"
+        ],
+        "score": -1
+      },
       {
         "title": "UK Stock Market Today: FTSE 100 Futures Edge Higher As Fed Minutes Loom",
         "dovishHits": [],
@@ -35,12 +43,10 @@
         "score": 0
       },
       {
-        "title": "Australian Stock Market Today: ASX Futures Edge Up On Hawkish Fed Rate Expectations",
+        "title": "How High Could Interest Rates Go In 2027?",
         "dovishHits": [],
-        "hawkishHits": [
-          "hawkish"
-        ],
-        "score": -1
+        "hawkishHits": [],
+        "score": 0
       },
       {
         "title": "Trump Says the Fed\u2019s Rate Hikes Are a Bigger Problem Than China",
