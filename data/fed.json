@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-31T13:42:29.225691+00:00",
+  "generated": "2027-01-01T14:09:20.566955+00:00",
   "rate": {
     "currentRange": {
       "lower": 4.0,
       "upper": 4.25
     },
-    "asOfDate": "2026-12-31",
+    "asOfDate": "2027-01-01",
     "lastChange": {
       "date": "2026-12-10",
       "direction": "raised",
