@@ -1,5 +1,5 @@
 {
-  "generated": "2027-01-01T14:09:20.566955+00:00",
+  "generated": "2027-01-02T12:50:13.372131+00:00",
   "rate": {
     "currentRange": {
       "lower": 4.0,
@@ -25,8 +25,8 @@
   "newsLean": {
     "label": "Leaning toward holding/hiking",
     "dovishCount": 0,
-    "hawkishCount": 2,
-    "headlineCount": 4,
+    "hawkishCount": 1,
+    "headlineCount": 3,
     "headlines": [
       {
         "title": "Canadian Stock Market Today: TSX Futures Nudge Higher On Hawkish Fed Minutes Watch",
@@ -47,15 +47,6 @@
         "dovishHits": [],
         "hawkishHits": [],
         "score": 0
-      },
-      {
-        "title": "Trump Says the Fed\u2019s Rate Hikes Are a Bigger Problem Than China",
-        "dovishHits": [],
-        "hawkishHits": [
-          "hike",
-          "hikes"
-        ],
-        "score": -2
       }
     ]
   }
